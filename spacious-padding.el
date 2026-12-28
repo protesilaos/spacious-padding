@@ -265,7 +265,7 @@ Emacs give us control of this attribute at the level of the individual face."
   "Mode line faces relevant to `spacious-padding-mode'.")
 
 (defvar spacious-padding--header-line-faces
-  '(header-line header-line-highlight header-line-inactive)
+  '(header-line header-line-active header-line-inactive header-line-highlight)
   "Header line faces relevant to `spacious-padding-mode'.")
 
 (defvar spacious-padding--tab-bar-faces
@@ -422,6 +422,7 @@ hooks that pass one or more arguments to it, such as
      `(margin ((t :background ,bg-main)))
      `(line-number ((t :background ,bg-main)))
      `(header-line ((t ,@(spacious-padding-set-face-box-padding 'header-line 'default :header-line-active))))
+     `(header-line-active ((t ,@(spacious-padding-set-face-box-padding 'header-line-active 'default :header-line-active))))
      `(header-line-inactive ((t ,@(spacious-padding-set-face-box-padding 'header-line-inactive 'shadow :header-line-inactive))))
      `(header-line-highlight ((t :box (:color ,fg-main))))
      `(keycast-key ((t ,@(spacious-padding-set-face-box-padding 'keycast-key 'default))))
@@ -453,6 +454,7 @@ hooks that pass one or more arguments to it, such as
      '(margin (( )))
      '(line-number (( )))
      '(header-line (( )))
+     '(header-line-active (( )))
      '(header-line-inactive (( )))
      '(keycast-key (( )))
      '(header-line-highlight (( )))
